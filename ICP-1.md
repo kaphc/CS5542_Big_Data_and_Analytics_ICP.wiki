@@ -1,10 +1,9 @@
-Powershell scripts are used to run [installation](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Source/install.ps1) and [verification](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Source/verify.ps1) steps.
 ### Table of Contents
-**[Gitshell](#gitshell)**<br>
-**[GitHub desktop](#github-desktop)**<br>
-**[Zen Hub Plugin](#zen-hub-plugin)**<br>
-**[Creatly account](#creatly-account)**<br>
-**[Webstorm](#webstorm)**<br>
+**[1. Screenshot of the GitHub desktop](#gitshell)**<br>
+**[2. Screenshot of Zenhub plugin in your browser](#github-desktop)**<br>
+**[3. Screenshots of all the installed IDEs](#zen-hub-plugin)**<br>
+**[4. python version](#creatly-account)**<br>
+**[5. Screenshot of a tensorflow code](#webstorm)**<br>
 **[Android studio](#android-studio)**<br>
 **[Brackets](#brackets)**<br>
 **[Node and NPM](#node-and-npm)**<br>
