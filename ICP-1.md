@@ -1,99 +1,25 @@
 ### Table of Contents
-**[1. Screenshot of the GitHub desktop](#gitshell)**<br>
-**[2. Screenshot of Zenhub plugin in your browser](#github-desktop)**<br>
-**[3. Screenshots of all the installed IDEs](#zen-hub-plugin)**<br>
-**[4. python version](#creatly-account)**<br>
-**[5. Screenshot of a tensorflow code](#webstorm)**<br>
-**[Android studio](#android-studio)**<br>
-**[Brackets](#brackets)**<br>
-**[Node and NPM](#node-and-npm)**<br>
-**[Ionic CLI](#ionic-cli)**<br>
-## Gitshell
-### Installation:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> choco install -y git
-```
-### Verification:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> git --version
-git version 2.18.0.windows.1
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> git config --global user.email
-kaphc@mail.umkc.edu
-```
-## GitHub desktop
-### Installation:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> choco install -y github
-```
-### Verification:
-![](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Documentation/GitHub-Desktop.PNG)
-## Zen Hub Plugin
-### Verification:
-![](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Documentation/ZenHub.PNG)
-## Creatly account
-### Verification:
-![](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Documentation/Creatly.PNG)
-## Webstorm:
-### Installation:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> choco install -y webstorm
-```
-### Verification:
-![](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Documentation/Webstorm.PNG)
-## Android studio
-### Installation:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> choco install -y androidstudio
-```
-### Verification:
-![](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Documentation/Android-Studio.PNG)
-## Brackets
-### Installation:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> choco install -y brackets
-```
-### Verification:
-![](https://github.com/kaphc/CS5551_ASE_ICP/blob/master/ICP-1/Documentation/Brackets.PNG)
-## Node and NPM
-### Installation:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> choco install -y nodejs
-```
-### Verification:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> npm --version
-6.2.0
-```
-## Ionic CLI
-### Installation:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> npm install -g cordova ionic
-```
-### Verification:
-```
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> ionic --version
-4.1.1
-PS C:\Users\Kavin Kumar\Documents\GitHub\CS5551_ASE_ICP\ICP-1\Source> ionic
+**[1. Screenshot of the GitHub desktop](#github_desktop)**<br>
+**[2. Screenshot of Zenhub plugin in your browser](#zenhub)**<br>
+**[3. Screenshots of all the installed IDEs](#ide)**<br>
+**[4. python version](#python)**<br>
+**[5. Screenshot of a tensorflow code](#tensorflow)**<br>
+<a name="github_desktop"/>
+## 1. Screenshot of the GitHub desktop
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/github_desktop.PNG)
+<a name="zenhub"/>
+## 2. Screenshot of Zenhub plugin in your browser
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/zen_hub_plugin.PNG)
+<a name="ide"/>
+## 3. Screenshots of all the installed IDEs
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/IntelliJ.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/Pycharm.PNG)
+<a name="python"/>
+## 4. python version
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/python.PNG)
+<a name="tensorflow"/>
+## 5. Screenshot of a tensorflow code
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/tensorflow_installation_1.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/tensorflow_installation_2.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-1/tensorflow_program.PNG)
 
-   _             _
-  (_) ___  _ __ (_) ___
-  | |/ _ \| '_ \| |/ __|
-  | | (_) | | | | | (__
-  |_|\___/|_| |_|_|\___|  CLI 4.1.1
-
-
-  Usage:
-
-    $ ionic <command> [<args>] [--help] [--verbose] [--quiet] [--no-interactive] [--no-color] [--confirm] [options]
-
-  Global Commands:
-
-    config <subcommand> ...... Manage CLI and project config values (subcommands: get, set, unset)
-    docs ..................... Open the Ionic documentation website
-    info ..................... Print project, system, and environment information
-    login .................... Login to Ionic Pro
-    logout ................... Logout of Ionic Pro
-    signup ................... Create an account for Ionic Pro
-    ssh <subcommand> ......... Commands for configuring SSH keys (subcommands: add, delete, generate, list, setup, use)
-    start .................... Create a new project
-```
