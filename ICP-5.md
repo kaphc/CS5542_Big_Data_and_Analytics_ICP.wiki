@@ -1,6 +1,6 @@
 ### Table of Contents
 **[1. Dataset](#dataset)**<br>
-**[2. Training)](#training)**<br>
+**[2. Training](#training)**<br>
 **[3. Prediction](#prediction)**<br>
 <a name="dataset"/>
 ## 1. Dataset
