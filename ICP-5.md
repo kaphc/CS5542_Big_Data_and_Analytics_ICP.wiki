@@ -5,9 +5,9 @@ We made three folders for each of our classes
 3. Soccer
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-5/documentation/dataset.PNG)
 ## 2. Training
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-5/documentation/output_1.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-5/documentation/retrain_output_1.PNG)
 ## 3. Prediction
 Accuracy for each of the class
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-5/documentation/output_2.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-5/documentation/retrain_output_2.PNG)
 Image path for prediction
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-5/documentation/output_3.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/ICP-5/documentation/retrain_output_3.PNG)
