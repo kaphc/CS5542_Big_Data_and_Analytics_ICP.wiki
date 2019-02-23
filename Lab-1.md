@@ -32,6 +32,8 @@
 <a name="sift"/>
 ## 4. SIFT feature extraction
 #### At last we performed [SIFT feature extraction](https://en.wikipedia.org/wiki/Scale-invariant_feature_transform) on sample images taken from filtered dataset
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/code1.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/code2.PNG)
 #### Here are some examples for
 #### Baseball
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/baseball_1.png)
