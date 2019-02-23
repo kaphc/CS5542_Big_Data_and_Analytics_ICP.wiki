@@ -1,4 +1,4 @@
-### Objectives:
+### Table of Contents:
 **[1. Dataset Description](#datset_description)**<br>
 **[2. Performing NLP on image captions](#nlp)**<br>
 **[3. Image Statistics](#statistics)**<br>
