@@ -34,11 +34,11 @@
 #### At last we performed [SIFT feature extraction](https://en.wikipedia.org/wiki/Scale-invariant_feature_transform) on sample images taken from filtered dataset
 #### Here are some examples for
 #### Baseball
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/baseball_1.PNG)
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/baseball_2.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/baseball_1.png)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/baseball_2.png)
 #### Football
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/football_1.PNG)
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/football_2.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/football_1.png)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/football_2.png)
 #### Basketball
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/basketball_1.PNG)
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/basketball_2.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/basketball_1.png)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-1/documentation/basketball_2.png)
