@@ -4,9 +4,9 @@
 **[3. NLP Metrics](#q3)**<br>
 <a name="q1"/>
 ## 1. Making captions for our dataset using the Show and Tell model.
-#### What is show and tell model?
-The [Show and Tell](https://arxiv.org/abs/1411.4555) model is built using a deep neural network which can describe about the content of images. 
-#### What model did we use?
-We used a pre-trained model trained from MSCOCO dataset and trained for 2MM iterations.
-#### Input and Output of the model
+#### Code Flow
+1. Load the pre-trained model
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/1.PNG)
+This model is trained on MSCOCO dataset where CNN and LSTM are used. This model takes an image as input and gives us a description of the image. CNN is used for image embedding that is to create a dense feature vector. LSTM (recurrent neural network) is used to make captions(descriptions) for the images.
+
 In
