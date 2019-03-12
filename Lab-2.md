@@ -37,3 +37,9 @@ Code to calculate the BLUE Score
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/10.PNG)
 The output of the above code
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/9.PNG)
+#### 2. ROGUE Score:<br>
+Rogue Score stands for Recall-Oriented Understudy for Gisting Evaluation. It is calculated by comparing the sentences automatically produced summary and translation.
+Code to calculate the BLUE Score
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/13.PNG)
+The output of the above code
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/12.PNG)
