@@ -28,7 +28,7 @@ We made this part as a loop to create a caption for all of our dataset<br>
 #### To create four captions for each of the images we need to change the Beam Size value to 4
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/8.PNG)<br>
 #### This is the output of the above code that is creating four captions for each of the images.<br>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/8.PNG)<br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/9.PNG)<br>
 <a name="q2"/>
 ## 3. NLP Metrics
 #### 1. BLEU Score:<br>
@@ -36,7 +36,7 @@ BLEU Score is calculated to find the number of common words between two sentence
 Code to calculate the BLUE Score<br>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/10.PNG)<br>
 The output of the above code<br>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/9.PNG)<br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-2/Documentation/11.PNG)<br>
 #### 2. ROGUE Score:<br>
 Rogue Score stands for Recall-Oriented Understudy for Gisting Evaluation. It is calculated by comparing the sentences automatically produced summary and translation.<br>
 Code to calculate the BLUE Score<br>
