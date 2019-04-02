@@ -55,7 +55,6 @@ At last decoder model combines both using an addition operation and fed to a den
 As our model learns fastly which can lead us to overfitting. so we have dev data to push out the model whenever the model has minimum loss on the validation dataset.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/13.PNG)
 At last we have created the show and tell model.
-<a name="q1b">
 ### b. Generate new captions for the sports data using the trained model.</br>
 input -> descriptions.txt</br>
 intermediate output -> tokenizer.pkl(contains all set of words in the descriptions.txt file)</br>
