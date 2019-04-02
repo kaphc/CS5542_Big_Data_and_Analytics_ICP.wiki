@@ -53,7 +53,8 @@ Both of the above model produce 256 element vector and 50% dropout to avoid over
 At last decoder model combines both using an addition operation and fed to a dense 256 neuron layer that can predict the entore output vocabulary for the next word.
 ![](12.PNG)
 3. Fit the defined model
-
+As our model learns fastly which can lead us to overfitting. so we have dev data to push out the model whenever the model has minimum loss on the validation dataset.
+![](13.PNG)
 <a name="q1b">
 <a name="q1c">
 <a name="q2a">
