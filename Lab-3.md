@@ -77,3 +77,11 @@ caption</br>
 ### c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.</br>
 #### OUTPUT</br>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o5.PNG)
+## 2. Data Analytics based on Unsupervised Learning</br>
+### a. Normal KMeans Clustering (only machine learning without deep learning)</br>
+We have loaded the caption data file and created five clusters. We also printed the top words from each of these words. Predicted a sentence and found which cluster it belongs to.</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/15.PNG)</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/16.PNG)</br>
+### Inference</br>
+We where able to cluster the words like one of our clusters had words related to sports and other to objects.</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/17.PNG)</br>
