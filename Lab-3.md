@@ -7,54 +7,61 @@
 **[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>
 
 ## 1. Image Caption Generator
-Create/generate captions for the images.
+Create/generate captions for the images.<br/>
 <a name="q1a">
-### a. Create a show and tell model using our sports data.
-#### i. Preparing the image data
-input -> set of sports images 
-output -> features.pkl (all the features of the given images)
-1. At first, we have used a pre-trained model to interpret the contents of the images. We have used [VGG model](https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/) to do that. 
-2. We have removed the last layer from the loaded model. Since we are interested only in the internal representation that is featured. 
-3. extract features in the below code will load the image, prepare it for VGG and store the predicted features from the VGG model.
-4. At last, save this predicted feature to "features.pkl".
+### a. Create a show and tell model using our sports data.<br/>
+#### i. Preparing the image data<br/>
+input -> set of sports images <br/>
+output -> features.pkl (all the features of the given images)<br/>
+1. At first, we have used a pre-trained model to interpret the contents of the images. We have used [VGG model]<br/>(https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/) to do that. 
+2. We have removed the last layer from the loaded model. Since we are interested only in the internal representation that is featured. <br/>
+3. extract features in the below code will load the image, prepare it for VGG and store the predicted features from the VGG model.<br/>
+4. At last, save this predicted feature to "features.pkl".<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/1.PNG)
-#### ii. Preparing the captions data
-input -> sports_captions.txt (captions in uppercase, punctuations, etc.,)
-output -> description.txt (cleaned captions)
-1. At first, we load the captions dataset in load_doc().
+#### ii. Preparing the captions data<br/>
+input -> sports_captions.txt (captions in uppercase, punctuations, etc.,)<br/>
+output -> description.txt (cleaned captions)<br/>
+1. At first, we load the captions dataset in load_doc().<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/2.PNG)
-2. Next, we have created a dictionary containing filenames and its corresponding captions in load_descriptions.
+2. Next, we have created a dictionary containing filenames and its corresponding captions in load_descriptions.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/3.PNG)
-3. We cleaned the descriptions that are converting all words to lowercase, remove all punctuations, remove all words less than one or equal to one character and remove words with numbers in clean_description().
+3. We cleaned the descriptions that are converting all words to lowercase, remove all punctuations, remove all words less than one or equal to one character and remove words with numbers in clean_description().<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/4.PNG)
-4. At last, we stored these cleaned descriptions to descriptions.txt in save_descriptions().
+4. At last, we stored these cleaned descriptions to descriptions.txt in save_descriptions().<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/5.PNG)
-#### iii. Train the Deep Learning Model
-input ->
-output ->
-1. Loading data
-a. load_set() will load the all the set of filenames from the passed text file name
+#### iii. Train the Deep Learning Model<br/>
+input -> train_images, features.pkl (created features) and descriptions.txt<br/>
+output -> H5 model<br/>
+1. Loading data<br/>
+a. load_set() will load the all the set of filenames from the passed text file name<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/6.PNG)
-b. load_clean_descriptions() will now load the cleaned descriptions from "description.txt" and return the dictionary of identifiers to the list of text captions. we also add "startseq" and "endseq" as the end model will need first word to kick-off the text generation process and the last word to signal the end of the process.
+b. load_clean_descriptions() will now load the cleaned descriptions from "description.txt" and return the dictionary of identifiers to the list of text captions. we also add "startseq" and "endseq" as the end model will need first word to kick-off the text generation process and the last word to signal the end of the process.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/7.PNG)
-c. load_photo_features() will load the photo features and filter only what we needed
+c. load_photo_features() will load the photo features and filter only what we needed<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/8.PNG)
-d. to_lines() will convert the dictionary into a list of strings and create_tokenizer to fit a tokenizer.
+d. to_lines() will convert the dictionary into a list of strings and create_tokenizer to fit a tokenizer.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/9.PNG)
-e. for each of the caption we split them into words like this
+e. for each of the caption we split them into words like this<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/10.PNG)
-that is creating tuples with an image and first word, then image with first two words.
-f. create_sequences() will transform the data in the above format that is two input arrays. one for photo feature and other is for the encoded text. Output for the next word in sequence. 
-Input text is encoded as integers ad fed into word embedding layer. photo features will be given directly. The model will now output a prediction as a probability distribution over other words in the dictionary. output data is encoded using one-hot
+that is creating tuples with an image and first word, then image with first two words.<br/>
+f. create_sequences() will transform the data in the above format that is two input arrays. one for photo feature and other is for the encoded text. Output for the next word in sequence. <br/>
+Input text is encoded as integers ad fed into word embedding layer. photo features will be given directly. The model will now output a prediction as a probability distribution over other words in the dictionary. output data is encoded using one-hot<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/11.PNG)
-2. Defining the model
-The photo feature extractor model needs input photo features of a vector of 4096 elements. The sequence processor model needs input sequences with a predefined length which is fed to embedding layer and followed by an LSTM layer with 256 memory units.
-Both of the above model produce 256 element vector and 50% dropout to avoid overfitting.
-At last decoder model combines both using an addition operation and fed to a dense 256 neuron layer that can predict the entore output vocabulary for the next word.
+2. Defining the model<br/>
+The photo feature extractor model needs input photo features of a vector of 4096 elements. The sequence processor model needs input sequences with a predefined length which is fed to embedding layer and followed by an LSTM layer with 256 memory units.<br/>
+Both of the above model produce 256 element vector and 50% dropout to avoid overfitting.<br/>
+At last decoder model combines both using an addition operation and fed to a dense 256 neuron layer that can predict the entore output vocabulary for the next word.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/12.PNG)
-3. Fit the defined model
-As our model learns fastly which can lead us to overfitting. so we have dev data to push out the model whenever the model has minimum loss on the validation dataset.
+3. Fit the defined model<br/>
+As our model learns fastly which can lead us to overfitting. so we have dev data to push out the model whenever the model has minimum loss on the validation dataset.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/13.PNG)
 <a name="q1b">
+### b. Generate new captions for the sports data using the trained model.</br>
+input -> descriptions.txt</br>
+intermediate output -> tokenizer.pkl(contains all set of words in the descriptions.txt file)</br>
+final output -> generated captions</br>
+Now to generate the new captions we need tokenizer and save them to tokenizer.pkl
+![]()
 <a name="q1c">
+
 <a name="q2a">
