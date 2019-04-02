@@ -2,7 +2,7 @@
 ### 1. Image Caption Generator
 **[a. Create a show and tell model using our sports data.](#q1a)**<br>
 **[b. Generate new captions for the sports data using the trained model.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3#b-generate-new-captions-for-the-sports-data-using-the-trained-model)**<br>
-**[c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.](#q1c)**<br>
+**[c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3#c-measure-the-accuracy-of-the-generated-captions-in-bleu-cider-meteor-and-rogue)**<br>
 ### 2. Data Analytics based on Unsupervised Learning
 **[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>\
 ## 1. Image Caption Generator
@@ -17,6 +17,8 @@ output -> features.pkl (all the features of the given images)<br/>
 3. extract features in the below code will load the image, prepare it for VGG and store the predicted features from the VGG model.<br/>
 4. At last, save this predicted feature to "features.pkl".<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/1.PNG)
+#### OUTPUT</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o1.PNG)
 #### ii. Preparing the captions data<br/>
 input -> sports_captions.txt (captions in uppercase, punctuations, etc.,)<br/>
 output -> description.txt (cleaned captions)<br/>
@@ -28,6 +30,8 @@ output -> description.txt (cleaned captions)<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/4.PNG)
 4. At last, we stored these cleaned descriptions to descriptions.txt in save_descriptions().<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/5.PNG)
+#### OUTPUT</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o2.PNG)
 #### iii. Train the Deep Learning Model<br/>
 input -> train_images, features.pkl (created features) and descriptions.txt<br/>
 output -> H5 model<br/>
@@ -55,6 +59,8 @@ At last decoder model combines both using an addition operation and fed to a den
 As our model learns fastly which can lead us to overfitting. so we have dev data to push out the model whenever the model has minimum loss on the validation dataset.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/13.PNG)
 At last we have created the show and tell model.
+#### OUTPUT</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o3.PNG)
 ### b. Generate new captions for the sports data using the trained model.</br>
 input -> descriptions.txt</br>
 intermediate output -> tokenizer.pkl(contains all set of words in the descriptions.txt file)</br>
@@ -63,4 +69,9 @@ Now to generate the new captions we need tokenizer and save them to tokenizer.pk
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/14.PNG)
 At last we create or generate the sequence with startseq for our test image.
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/15.PNG)
+#### OUTPUT</br>
+Image</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/Show_and_Tell/example.jpg)
+caption</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o4.PNG)
 ### c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.</br>
