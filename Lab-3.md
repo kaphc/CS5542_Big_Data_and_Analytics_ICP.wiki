@@ -1,7 +1,7 @@
 ## Table of Contents:
 ### 1. Image Caption Generator
 **[a. Create a show and tell model using our sports data.](#q1a)**<br>
-**[b. Generate new captions for the sports data using the trained model.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3)**<br>
+**[b. Generate new captions for the sports data using the trained model.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3#b-generate-new-captions-for-the-sports-data-using-the-trained-model)**<br>
 **[c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.](#q1c)**<br>
 ### 2. Data Analytics based on Unsupervised Learning
 **[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>\
@@ -59,8 +59,8 @@ At last we have created the show and tell model.
 input -> descriptions.txt</br>
 intermediate output -> tokenizer.pkl(contains all set of words in the descriptions.txt file)</br>
 final output -> generated captions</br>
-Now to generate the new captions we need tokenizer and save them to tokenizer.pkl
-![]()
-<a name="q1c">
-
-<a name="q2a">
+Now to generate the new captions we need tokenizer and save them to tokenizer.pkl</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/14.PNG)
+At last we create or generate the sequence with startseq for our test image.
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/15.PNG)
+### c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.</br>
