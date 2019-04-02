@@ -48,11 +48,12 @@ f. create_sequences() will transform the data in the above format that is two in
 Input text is encoded as integers ad fed into word embedding layer. photo features will be given directly. Model will now output a prediction as probability distribution over other words in dictionary. output data is encoded using one-hot
 ![](11.PNG)
 2. Defining the model
-The photo feature extractor model needs input photo features of a vector of 4096 elements. The sequence processor model needs input sequences with a predefined length which is fed to embedding layer and and followed by an LSTM layer with 256 memory units.
+The photo feature extractor model needs input photo features of a vector of 4096 elements. The sequence processor model needs input sequences with a predefined length which is fed to embedding layer and followed by an LSTM layer with 256 memory units.
 Both of the above model produce 256 element vector and 50% dropout to avoid overfitting.
 At last decoder model combines both using an addition operation and fed to a dense 256 neuron layer that can predict the entore output vocabulary for the next word.
 ![](12.PNG)
-3. 
+3. Fit the defined model
+
 <a name="q1b">
 <a name="q1c">
 <a name="q2a">
