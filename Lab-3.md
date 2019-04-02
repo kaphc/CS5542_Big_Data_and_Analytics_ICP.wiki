@@ -4,7 +4,7 @@
 **[b. Generate new captions for the sports data using the trained model.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3#b-generate-new-captions-for-the-sports-data-using-the-trained-model)**<br>
 **[c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3#c-measure-the-accuracy-of-the-generated-captions-in-bleu-cider-meteor-and-rogue)**<br>
 ### 2. Data Analytics based on Unsupervised Learning
-**[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>\
+**[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>
 ## 1. Image Caption Generator
 Create/generate captions for the images.<br/>
 <a name="q1a">
@@ -75,3 +75,5 @@ Image</br>
 caption</br>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o4.PNG)
 ### c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.</br>
+#### OUTPUT</br>
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o5.PNG)
