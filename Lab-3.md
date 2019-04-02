@@ -1,7 +1,7 @@
 ## Table of Contents:
 ### 1. Image Caption Generator
 **[a. Create a show and tell model using our sports data.](#q1a)**<br>
-**[b. Generate new captions for the sports data using the trained model.](#q1b)**<br>
+**[b. Generate new captions for the sports data using the trained model.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3)**<br>
 **[c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.](#q1c)**<br>
 ### 2. Data Analytics based on Unsupervised Learning
 **[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>\
