@@ -4,8 +4,7 @@
 **[b. Generate new captions for the sports data using the trained model.](#q1b)**<br>
 **[c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.](#q1c)**<br>
 ### 2. Data Analytics based on Unsupervised Learning
-**[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>
-
+**[Perform analytics on the sports data using machine and deep learning based upon unsupervised learning.](#q2a)**<br>\
 ## 1. Image Caption Generator
 Create/generate captions for the images.<br/>
 <a name="q1a">
@@ -13,7 +12,7 @@ Create/generate captions for the images.<br/>
 #### i. Preparing the image data<br/>
 input -> set of sports images <br/>
 output -> features.pkl (all the features of the given images)<br/>
-1. At first, we have used a pre-trained model to interpret the contents of the images. We have used [VGG model]<br/>(https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/) to do that. 
+1. At first, we have used a pre-trained model to interpret the contents of the images. We have used [VGG model](https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/) to do that. </br>
 2. We have removed the last layer from the loaded model. Since we are interested only in the internal representation that is featured. <br/>
 3. extract features in the below code will load the image, prepare it for VGG and store the predicted features from the VGG model.<br/>
 4. At last, save this predicted feature to "features.pkl".<br/>
@@ -55,6 +54,7 @@ At last decoder model combines both using an addition operation and fed to a den
 3. Fit the defined model<br/>
 As our model learns fastly which can lead us to overfitting. so we have dev data to push out the model whenever the model has minimum loss on the validation dataset.<br/>
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/13.PNG)
+At last we have created the show and tell model.
 <a name="q1b">
 ### b. Generate new captions for the sports data using the trained model.</br>
 input -> descriptions.txt</br>
