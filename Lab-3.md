@@ -37,19 +37,19 @@ input -> train_images, features.pkl (created features) and descriptions.txt<br/>
 output -> H5 model<br/>
 1. Loading data<br/>
 a. load_set() will load the all the set of filenames from the passed text file name<br/>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/6.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/6.PNG)</br>
 b. load_clean_descriptions() will now load the cleaned descriptions from "description.txt" and return the dictionary of identifiers to the list of text captions. we also add "startseq" and "endseq" as the end model will need first word to kick-off the text generation process and the last word to signal the end of the process.<br/>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/7.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/7.PNG)<br/>
 c. load_photo_features() will load the photo features and filter only what we needed<br/>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/8.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/8.PNG)<br/>
 d. to_lines() will convert the dictionary into a list of strings and create_tokenizer to fit a tokenizer.<br/>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/9.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/9.PNG)<br/>
 e. for each of the caption we split them into words like this<br/>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/10.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/10.PNG)<br/>
 that is creating tuples with an image and first word, then image with first two words.<br/>
 f. create_sequences() will transform the data in the above format that is two input arrays. one for photo feature and other is for the encoded text. Output for the next word in sequence. <br/>
 Input text is encoded as integers ad fed into word embedding layer. photo features will be given directly. The model will now output a prediction as a probability distribution over other words in the dictionary. output data is encoded using one-hot<br/>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/11.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/11.PNG)<br/>
 2. Defining the model<br/>
 The photo feature extractor model needs input photo features of a vector of 4096 elements. The sequence processor model needs input sequences with a predefined length which is fed to embedding layer and followed by an LSTM layer with 256 memory units.<br/>
 Both of the above model produce 256 element vector and 50% dropout to avoid overfitting.<br/>
@@ -66,17 +66,17 @@ input -> descriptions.txt</br>
 intermediate output -> tokenizer.pkl(contains all set of words in the descriptions.txt file)</br>
 final output -> generated captions</br>
 Now to generate the new captions we need tokenizer and save them to tokenizer.pkl</br>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/14.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/14.PNG)<br/>
 At last we create or generate the sequence with startseq for our test image.
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/15.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/15.PNG)<br/>
 #### OUTPUT</br>
 Image</br>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/Show_and_Tell/example.jpg)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/Show_and_Tell/example.jpg)<br/>
 caption</br>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o4.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o4.PNG)<br/>
 ### c. Measure the accuracy of the generated captions in BLEU, CIDER, METEOR, and ROGUE.</br>
 #### OUTPUT</br>
-![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o5.PNG)
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-3/documentation/o5.PNG)<br/>
 ## 2. Data Analytics based on Unsupervised Learning</br>
 ### a. Normal KMeans Clustering (only machine learning without deep learning)</br>
 We have loaded the caption data file and created five clusters. We also printed the top words from each of these words. Predicted a sentence and found which cluster it belongs to.</br>
