@@ -6,30 +6,30 @@
 [5. Pre-processing the stored caption file.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#5-pre-processing-the-stored-caption-file)<br />
 [6. Training show and tell model.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#6-training-show-and-tell-model)<br />
 ## 1. Downloading videos with subtitles from YouTube.
-* Used [pytube](https://python-pytube.readthedocs.io/en/latest/) to download the video and its corresponding subtitles from YouTube.
+* Used [pytube](https://python-pytube.readthedocs.io/en/latest/) to download the video and its corresponding subtitles from YouTube.<br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/1.PNG)
-* The extracted video is stored in  "data/video" folder and subtitle is written into a text file in "data/youtube_captions" folder.
+* The extracted video is stored in  "data/video" folder and subtitle is written into a text file in "data/youtube_captions" folder.<br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/2.PNG)
 * Downloaded highlights of a cricket ODI match - [https://www.youtube.com/watch?v=kxr61zVIRkI&list=PLtJ7_8hHajQEMSHh_Hq5dSku47WGNpAqk](https://www.youtube.com/watch?v=kxr61zVIRkI&list=PLtJ7_8hHajQEMSHh_Hq5dSku47WGNpAqk).
 ## 2. Extracting image frames from the downloaded video.
 * Used [cv2](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html) to extract images from the videos. 
-* Each of the subtitle has sequence number, Two-hash arrow to separate beginning and end time codes, caption text and a blank line to separate the captions.  
+* Each of the subtitle has sequence number, Two-hash arrow to separate beginning and end time codes, caption text and a blank line to separate the captions.  <br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/3.PNG)
 * Parsed the subtitle file and took image frames from the video for each 1000 milliseconds.
-* Image frames are then stored as [video number]_[time in video in milliseconds] like "1_1000", "2_3000", "2_3400".
+* Image frames are then stored as [video number]_[time in video in milliseconds] like "1_1000", "2_3000", "2_3400".<br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/4.PNG)
 ## 3. Pre-processing the extracted image frames.
 * As a part of pre-processing we cropped images at the bottom as most of the images has the score board at bottom and we do not want the show and tell model to take them as features.
-* Again used [cv2](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html) for cropping the images.
+* Again used [cv2](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html) for cropping the images.<br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/5.PNG)
 * Cropped images or replaced with original ones
 ## 4. Storing the image frame names with its corresponding caption from the downloaded subtitles.
-* While storing the image frames we also make a note of the image frame name in a text file with its corresponding subtitle.
+* While storing the image frames we also make a note of the image frame name in a text file with its corresponding subtitle.<br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/6.PNG)
-* Now our new text file contains the image names and its corresponding captions in "captions.txt" file.
+* Now our new text file contains the image names and its corresponding captions in "captions.txt" file.<br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/7.PNG)
 ## 5. Pre-processing the stored caption file.
-* As a part of pre-processing the caption file we removed all the html tags in the subtitles.
+* As a part of pre-processing the caption file we removed all the html tags in the subtitles.<br />
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/8.PNG)
 ## 6. Training show and tell model.
 * Trained a show and tell model using LSTM like [LAB-3](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-3) on Filckr30k dataset.
