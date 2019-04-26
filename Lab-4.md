@@ -45,6 +45,6 @@
 ## 8. Model evaluation
 * We measured the model by calculating BLEU score on the generated captions and actual captions.
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/13.PNG)
-
+![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/14.PNG)
 
 
