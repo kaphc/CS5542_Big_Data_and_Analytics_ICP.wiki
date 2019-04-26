@@ -1,10 +1,10 @@
 ## Table of Contents:
-1. Downloading videos with subtitles from YouTube.
-2. Extracting image frames from the downloaded video.
-3. Pre-processing the extracted image frames.
-4. Storing the image frame names with its corresponding caption from the downloaded subtitles.
-5. Pre-processing the stored caption file.
-6. Training show and tell model.
+[1. Downloading videos with subtitles from YouTube.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#1-downloading-videos-with-subtitles-from-youtube)<br />
+[2. Extracting image frames from the downloaded video.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#2-extracting-image-frames-from-the-downloaded-video)<br />
+[3. Pre-processing the extracted image frames.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#3-pre-processing-the-extracted-image-frames)<br />
+[4. Storing the image frame names with its corresponding caption from the downloaded subtitles.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#4-storing-the-image-frame-names-with-its-corresponding-caption-from-the-downloaded-subtitles)<br />
+[5. Pre-processing the stored caption file.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#5-pre-processing-the-stored-caption-file)<br />
+[6. Training show and tell model.](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/wiki/Lab-4#6-training-show-and-tell-model)<br />
 ## 1. Downloading videos with subtitles from YouTube.
 * Used [pytube](https://python-pytube.readthedocs.io/en/latest/) to download the video and its corresponding subtitles from YouTube.
 ![](https://github.com/kaphc/CS5542_Big_Data_and_Analytics_ICP/blob/master/Lab-4/documentation/1.PNG)
